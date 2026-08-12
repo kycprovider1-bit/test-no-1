@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Prevent Google Translate body layout shifts & banner overlays */
+body {
+  top: 0px !important;
+  position: static !important;
+}
+
+.goog-te-banner-frame {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+}
+
+.goog-te-gadget {
+  font-family: inherit !important;
+  font-size: 10px !important;
+  color: #78716c !important;
+}
+
+.goog-te-gadget span {
+  display: none !important;
+}
+
+.VIpgJd-Z43Wfe-aStC8,
+.VIpgJd-Z43Wfe-aStC8-sn543d,
+.VIpgJd-Z43Wfe-aStC8-O2tw2e {
+  display: none !important;
+}
+
+#goog-gt-tt, 
+.goog-te-balloon-frame,
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(28, 25, 23, 0.5);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(239, 68, 68, 0.6);
+  border-radius: 2px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(239, 68, 68, 1);
+}
