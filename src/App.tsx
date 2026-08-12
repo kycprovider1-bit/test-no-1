@@ -884,36 +884,36 @@ export default function App() {
       </header>
 
       {/* Hero / Cover Section */}
-      <section className="relative bg-stone-200 dark:bg-stone-900 min-h-[440px] lg:min-h-[500px] flex items-center overflow-hidden transition-colors duration-300">
+      <section className="relative bg-stone-200 dark:bg-stone-900 min-h-[220px] lg:min-h-[260px] flex items-center overflow-hidden transition-colors duration-300">
         <div className="absolute inset-0 z-0">
           <div className="absolute right-0 top-0 w-full lg:w-3/5 h-full bg-stone-300 dark:bg-stone-800 transform -skew-x-6 translate-x-12 lg:translate-x-24 opacity-60 lg:opacity-100"></div>
-          <div className="absolute right-12 lg:right-24 bottom-10 w-72 h-72 border border-stone-400/50 dark:border-stone-700/50 rounded-full opacity-40 scale-125 hidden sm:block"></div>
-          <div className="absolute right-40 top-10 w-[450px] h-[500px] bg-stone-400/20 dark:bg-stone-600/10 rounded-full blur-[100px]"></div>
+          <div className="absolute right-12 lg:right-24 bottom-10 w-36 h-36 border border-stone-400/50 dark:border-stone-700/50 rounded-full opacity-40 scale-125 hidden sm:block"></div>
+          <div className="absolute right-40 top-10 w-[225px] h-[250px] bg-stone-400/20 dark:bg-stone-600/10 rounded-full blur-[100px]"></div>
           <div className="absolute right-0 top-0 w-full lg:w-1/2 h-full opacity-20 lg:opacity-35 mix-blend-multiply dark:mix-blend-overlay bg-cover bg-center" style={{ backgroundImage: `url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80')` }}></div>
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 w-full py-16">
-          <span className="inline-block text-[10px] sm:text-xs font-black tracking-[0.4em] uppercase text-stone-600 dark:text-stone-300 mb-4 bg-stone-300/60 dark:bg-stone-800/80 backdrop-blur-xs px-3 py-1">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 w-full py-8">
+          <span className="inline-block text-[9px] sm:text-[10px] font-black tracking-[0.3em] uppercase text-stone-600 dark:text-stone-300 mb-2 bg-stone-300/60 dark:bg-stone-800/80 backdrop-blur-xs px-2 py-0.5">
             Summer Collection 2026
           </span>
-          <h1 className="text-4xl sm:text-6xl lg:text-[76px] font-black leading-[0.9] tracking-tighter mb-6 text-stone-950 dark:text-white uppercase">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black leading-[0.95] tracking-tighter mb-3 text-stone-950 dark:text-white uppercase">
             ELEVATE YOUR<br/>EVERYDAY<br/>ESSENTIALS
           </h1>
-          <p className="text-xs sm:text-sm text-stone-700 dark:text-stone-300 mb-8 max-w-md leading-relaxed font-medium uppercase tracking-tight">
+          <p className="text-[10px] sm:text-xs text-stone-700 dark:text-stone-300 mb-4 max-w-xs leading-relaxed font-medium uppercase tracking-tight">
             Carefully crafted premium basics for the modern discerning individual. Quality over quantity.
           </p>
           <a 
             href="#products"
             onClick={() => setSelectedCategory('All')}
-            className="inline-block bg-stone-950 dark:bg-white text-white dark:text-stone-950 px-8 sm:px-10 py-4 font-black text-xs tracking-[0.2em] uppercase hover:bg-stone-800 dark:hover:bg-stone-200 transition-colors shadow-2xl active:scale-95"
+            className="inline-block bg-stone-950 dark:bg-white text-white dark:text-stone-950 px-4 sm:px-5 py-2 font-black text-[10px] tracking-[0.15em] uppercase hover:bg-stone-800 dark:hover:bg-stone-200 transition-colors shadow-xl active:scale-95"
           >
             Shop New Arrivals
           </a>
         </div>
 
-        <div className="absolute right-8 bottom-8 hidden sm:flex flex-col items-end z-10 pointer-events-none">
-          <span className="text-5xl font-black opacity-15 text-stone-950 dark:text-white leading-none">01.</span>
-          <span className="text-[10px] font-black uppercase tracking-widest text-stone-600 dark:text-stone-400">Curated Edit</span>
+        <div className="absolute right-8 bottom-4 hidden sm:flex flex-col items-end z-10 pointer-events-none">
+          <span className="text-3xl font-black opacity-15 text-stone-950 dark:text-white leading-none">01.</span>
+          <span className="text-[8px] font-black uppercase tracking-widest text-stone-600 dark:text-stone-400">Curated Edit</span>
         </div>
       </section>
 
